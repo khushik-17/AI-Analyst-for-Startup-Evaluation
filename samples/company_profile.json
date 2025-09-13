@@ -1,0 +1,15 @@
+{
+  "name": "Demo Startup",
+  "company_keywords": [
+    "Demo Startup",
+    "DemoStartup"
+  ],
+  "sector_keywords": [
+    "telehealth",
+    "digital clinic"
+  ],
+  "competitors": [
+    "Acme Health",
+    "WellCare"
+  ]
+}

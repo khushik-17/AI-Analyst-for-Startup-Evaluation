@@ -1,0 +1,15 @@
+
+rules:
+  - id: r_arr_mismatch
+    description: ARR should be roughly 12x MRR unless seasonality declared.
+    penalty: 5
+  - id: r_inflated_tam
+    description: TAM without bottoms-up calculation is weak.
+    penalty: 3
+  - id: r_trend_negative
+    description: Sector trend slope negative over 12 months.
+    penalty: 3
+  - id: r_competitor_velocity
+    description: Competitor engineering velocity 2x higher.
+    penalty: 2
+cap: 20
